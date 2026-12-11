@@ -39,7 +39,7 @@ if [ "$JSON" -eq 0 ]; then
   printf "\n${B}${C}"
   cat <<'BANNER'
   ╔════════════════════════════════════════════╗
-  ║   Claude 环境自检 v3  ·  by Xiaoyu  🐟        ║
+  ║    Claude 环境自检 v3  ·  by Xiaoyu        ║
   ╚════════════════════════════════════════════╝
 BANNER
   printf "${N}\n"
