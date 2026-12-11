@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================
-#  Claude 环境自检 v2 · by Xiaoyu
+#  Claude 环境自检 v3 · by Xiaoyu
 #  curl -fsSL <url> | bash                # 完整检测
 #  curl -fsSL <url> | bash -s -- --quick   # 快速（跳过耗时项）
 #  curl -fsSL <url> | bash -s -- --json    # 输出 JSON
